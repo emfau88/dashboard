@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T00:04:41Z",
+  "updatedAt": "2026-12-12T00:27:17Z",
   "games": {
     "hexfront": [
       {
@@ -503,6 +503,14 @@
         "rating": 2.73,
         "source": "kongregate_metrics",
         "fetchedAt": "2026-12-11T00:04:41Z"
+      },
+      {
+        "date": "2026-12-12",
+        "plays": 1834,
+        "favorites": 7,
+        "rating": 2.73,
+        "source": "kongregate_metrics",
+        "fetchedAt": "2026-12-12T00:27:17Z"
       }
     ],
     "galalaxy": [
@@ -1006,6 +1014,14 @@
         "rating": 3.09,
         "source": "kongregate_metrics",
         "fetchedAt": "2026-12-11T00:04:41Z"
+      },
+      {
+        "date": "2026-12-12",
+        "plays": 104,
+        "favorites": 3,
+        "rating": 3.09,
+        "source": "kongregate_metrics",
+        "fetchedAt": "2026-12-12T00:27:17Z"
       }
     ],
     "rooster-rage": [
@@ -1498,6 +1514,14 @@
         "rating": 3.29,
         "source": "kongregate_metrics",
         "fetchedAt": "2026-12-11T00:04:41Z"
+      },
+      {
+        "date": "2026-12-12",
+        "plays": 1149,
+        "favorites": 14,
+        "rating": 3.29,
+        "source": "kongregate_metrics",
+        "fetchedAt": "2026-12-12T00:27:17Z"
       }
     ],
     "kesselkrawall": [
@@ -1940,6 +1964,14 @@
         "rating": 2.0,
         "source": "kongregate_metrics",
         "fetchedAt": "2026-12-11T00:04:41Z"
+      },
+      {
+        "date": "2026-12-12",
+        "plays": 284,
+        "favorites": 0,
+        "rating": 2.0,
+        "source": "kongregate_metrics",
+        "fetchedAt": "2026-12-12T00:27:17Z"
       }
     ],
     "towers-and-tantrums": [
@@ -2158,6 +2190,14 @@
         "rating": 1.9,
         "source": "kongregate_metrics",
         "fetchedAt": "2026-12-11T00:04:41Z"
+      },
+      {
+        "date": "2026-12-12",
+        "plays": 206,
+        "favorites": 1,
+        "rating": 1.9,
+        "source": "kongregate_metrics",
+        "fetchedAt": "2026-12-12T00:27:17Z"
       }
     ]
   }

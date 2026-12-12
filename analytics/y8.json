@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T00:04:42Z",
+  "updatedAt": "2026-12-12T00:27:18Z",
   "games": {
     "kesselkrawall": [
       {
@@ -282,6 +282,14 @@
         "likes": 3,
         "source": "y8_public_page",
         "fetchedAt": "2026-12-11T00:04:42Z"
+      },
+      {
+        "date": "2026-12-12",
+        "plays": 470,
+        "rating": 8.6,
+        "likes": 3,
+        "source": "y8_public_page",
+        "fetchedAt": "2026-12-12T00:27:18Z"
       }
     ],
     "hexfront": [
@@ -692,6 +700,14 @@
         "likes": 5,
         "source": "y8_public_page",
         "fetchedAt": "2026-12-11T00:04:42Z"
+      },
+      {
+        "date": "2026-12-12",
+        "plays": 702,
+        "rating": 9.1,
+        "likes": 5,
+        "source": "y8_public_page",
+        "fetchedAt": "2026-12-12T00:27:18Z"
       }
     ],
     "galalaxy": [
@@ -1174,6 +1190,14 @@
         "likes": 18,
         "source": "y8_public_page",
         "fetchedAt": "2026-12-11T00:04:42Z"
+      },
+      {
+        "date": "2026-12-12",
+        "plays": 2246,
+        "rating": 9.5,
+        "likes": 18,
+        "source": "y8_public_page",
+        "fetchedAt": "2026-12-12T00:27:18Z"
       }
     ],
     "rooster-rage": [
@@ -1616,6 +1640,14 @@
         "likes": 15,
         "source": "y8_public_page",
         "fetchedAt": "2026-12-11T00:04:42Z"
+      },
+      {
+        "date": "2026-12-12",
+        "plays": 631,
+        "rating": 9.5,
+        "likes": 15,
+        "source": "y8_public_page",
+        "fetchedAt": "2026-12-12T00:27:18Z"
       }
     ]
   }
