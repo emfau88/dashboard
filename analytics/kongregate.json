@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T23:03:34Z",
+  "updatedAt": "2026-12-13T22:49:25Z",
   "games": {
     "hexfront": [
       {
@@ -1999,11 +1999,11 @@
       },
       {
         "date": "2026-12-13",
-        "plays": 284,
+        "plays": 285,
         "favorites": 0,
         "rating": 2.0,
         "source": "kongregate_metrics",
-        "fetchedAt": "2026-12-12T23:03:34Z"
+        "fetchedAt": "2026-12-13T22:49:25Z"
       }
     ],
     "towers-and-tantrums": [

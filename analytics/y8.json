@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T23:03:35Z",
+  "updatedAt": "2026-12-13T22:49:25Z",
   "games": {
     "kesselkrawall": [
       {
@@ -719,11 +719,11 @@
       },
       {
         "date": "2026-12-13",
-        "plays": 703,
+        "plays": 704,
         "rating": 9.1,
         "likes": 5,
         "source": "y8_public_page",
-        "fetchedAt": "2026-12-12T23:03:35Z"
+        "fetchedAt": "2026-12-13T22:49:25Z"
       }
     ],
     "galalaxy": [
@@ -1675,11 +1675,11 @@
       },
       {
         "date": "2026-12-13",
-        "plays": 633,
+        "plays": 635,
         "rating": 9.5,
         "likes": 15,
         "source": "y8_public_page",
-        "fetchedAt": "2026-12-12T23:03:35Z"
+        "fetchedAt": "2026-12-13T22:49:25Z"
       }
     ]
   }
